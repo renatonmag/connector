@@ -1,0 +1,14 @@
+{
+  "pollIntervalMs": 300,
+  "lookback": 3,
+  "metatraderApi": {
+    "baseUrl": "http://WINDOWS_HOST:PORT"
+  },
+  "sqlite": {
+    "path": "./data/market-data.sqlite",
+    "ohlcTable": "ohlc"
+  },
+  "subscriptions": [
+    { "symbol": "EURUSD", "timeframe": "M1" }
+  ]
+}

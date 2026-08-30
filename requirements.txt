@@ -1,0 +1,4 @@
+MetaTrader5
+supabase==2.18.1
+pydantic
+python-dotenv

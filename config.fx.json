@@ -1,0 +1,16 @@
+{
+  "interval_ms": 1000,
+  "lookback": 2,
+  "metatrader": {},
+  "supabase": {
+    "table": "candles"
+  },
+  "subscriptions": [
+    {
+      "symbol": "EURUSD",
+      "timeframe": "M10",
+      "include_volume": true
+    }
+  ]
+}
+
